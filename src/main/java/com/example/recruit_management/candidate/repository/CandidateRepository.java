@@ -23,7 +23,8 @@ public interface CandidateRepository
             c.age,
             c.yearsOfExperience,
             c.address,
-            c.bio
+            c.bio,
+            c.phoneNumber
         )
         From Candidate c
         WHERE (
