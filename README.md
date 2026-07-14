@@ -2,7 +2,7 @@
 
 # ☕ Java Assignment
 
-### **IOC-Session07: Parking Management**
+### **IOC-Session07: Recruit Management**
 
 </div>
 
@@ -17,6 +17,47 @@
 | **Class**       | PTHB260316 - Java Backend                                          |
 | **Session**     | Session07 - Data Binding And Validation                            |
 | **Instructor**  | Pham Tuan Binh - Github: [tuan-binh](https://github.com/tuan-binh) |
+
+---
+
+### 🛠️ Project Structure
+
+```text
+com/example/recruit_management/
+    ├── 📦 candidate/
+    │   ├── 📦 constant/
+    │   │   └── 🔒 CandidateMessage.java
+    │   ├── 📦 controller/
+    │   │   └── 🟢 CandidateRepository.java
+    │   ├── 📦 service/
+    │   │   ├── 📦 impl/
+    │   │   │   └── 🟢 CandidateServiceImpl.java
+    │   │   └── 🟤 ICandidateService.java
+    │   ├── 📦 repository/
+    │   │   └── 🟤 CandidateRepository.java
+    │   ├── 📦 exception/
+    │   │   └── 🚨 EmailAlreadyExistsException.java
+    │   ├── 📦 entity/
+    │   │   └── 💾 Candidate.java
+    │   └── 📦 dto/
+    │       ├── 📋 CandidateCreateDTO.java
+    │       ├── 📋 CandidateUpdateDTO.java
+    │       └── 📋 CandidateResponseDTO.java
+    ├── 📦 common/
+    │   ├── 📦 constant/
+    │   │   └── 🔒 CommonMessage.java
+    │   ├── 📦 exception/
+    │   │   ├── 🛡️ GlobalExceptionHandler.java
+    │   │   ├── 🚨 BusinessException.java
+    │   │   └── 🚨 ResourceNotFoundException.java
+    │   └── 📦 response/
+    │       ├── 📨 ApiResponse.java
+    │       └── 📄 PageResponse.java
+    ├── 📦 config/
+    ├── 📦 security/
+    └── 🚀 RecruitManagementApplication.java
+```
+
 
 ---
 
