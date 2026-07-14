@@ -41,6 +41,7 @@ com/example/recruit_management/
     │   │   └── 💾 Candidate.java
     │   └── 📦 dto/
     │       ├── 📋 CandidateCreateDTO.java
+    │       ├── 📋 CandidateUpdateDTO.java
     │       └── 📋 CandidateResponseDTO.java
     ├── 📦 common/
     │   ├── 📦 constant/
