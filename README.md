@@ -2,7 +2,7 @@
 
 # ☕ Java Assignment
 
-### **IOC-Session07: Parking Management**
+### **IOC-Session07: Recruit Management**
 
 </div>
 
