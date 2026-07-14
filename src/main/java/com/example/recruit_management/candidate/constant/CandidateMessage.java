@@ -53,4 +53,7 @@ public final class CandidateMessage {
     public static final String BIO_SIZE =
             "Tiểu sử của ứng viên phải từ 10 đến 200 ký tự.";
 
+    public static final String PHONE_PATTERN =
+            "Số điện thoại của ứng viên không hợp lệ";
+
 }
