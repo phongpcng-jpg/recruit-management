@@ -2,7 +2,10 @@ package com.example.recruit_management.candidate.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -11,6 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 import com.example.recruit_management.candidate.constant.CandidateMessage;
 import com.example.recruit_management.candidate.dto.CandidateCreateDTO;
 import com.example.recruit_management.candidate.dto.CandidateResponseDTO;
+import com.example.recruit_management.candidate.dto.CandidateUpdateDTO;
 import com.example.recruit_management.candidate.service.ICandidateService;
 import com.example.recruit_management.common.response.ApiResponse;
 import com.example.recruit_management.common.response.PageResponse;
@@ -78,6 +82,22 @@ public class CandidateController {
                 )
         );
 
+    }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<ApiResponse<CandidateResponseDTO>> updateCandidate(
+        @PathVariable("id") Long id,
+        @Valid @ModelAttribute CandidateUpdateDTO request
+    ) {
+
+        CandidateResponseDTO response = candidateService.update(id, request);
+
+        return ResponseEntity.ok(
+                ApiResponse.success(
+                    CandidateMessage.UPDATED, 
+                    response
+                )
+        );
     }
 
 }
