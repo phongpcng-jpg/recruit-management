@@ -1,5 +1,7 @@
 package com.example.recruit_management.candidate.dto;
 
+import com.fasterxml.jackson.annotation.JsonInclude;
+
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -23,5 +25,11 @@ public class CandidateResponseDTO {
     private Integer age;
     
     private Integer yearsOfExperience;
+
+    @JsonInclude(JsonInclude.Include.NON_EMPTY)
+    private String address;
+
+    @JsonInclude(JsonInclude.Include.NON_EMPTY)
+    private String bio;
 
 }
