@@ -21,7 +21,9 @@ public interface CandidateRepository
             c.fullName,
             c.email,
             c.age,
-            c.yearsOfExperience
+            c.yearsOfExperience,
+            c.address,
+            c.bio
         )
         From Candidate c
         WHERE (
