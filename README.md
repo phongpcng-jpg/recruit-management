@@ -20,6 +20,44 @@
 
 ---
 
+### 🛠️ Project Structure
+
+```text
+com/example/recruit_management/
+    ├── 📦 candidate/
+    │   ├── 📦 constant/
+    │   │   └── 🔒 CandidateMessage.java
+    │   ├── 📦 controller/
+    │   │   └── 🟢 CandidateRepository.java
+    │   ├── 📦 service/
+    │   │   ├── 📦 impl/
+    │   │   │   └── 🟢 CandidateServiceImpl.java
+    │   │   └── 🟤 ICandidateService.java
+    │   ├── 📦 repository/
+    │   │   └── 🟤 CandidateRepository.java
+    │   ├── 📦 exception/
+    │   │   └── 🚨 EmailAlreadyExistsException.java
+    │   ├── 📦 entity/
+    │   │   └── 💾 Candidate.java
+    │   └── 📦 dto/
+    │       ├── 📋 CandidateCreateDTO.java
+    │       └── 📋 CandidateResponseDTO.java
+    ├── 📦 common/
+    │   ├── 📦 exception/
+    │   │   ├── 🛡️ GlobalExceptionHandler.java
+    │   │   ├── 🚨 BusinessException.java
+    │   │   └── 🚨 ResourceNotFoundException.java
+    │   └── 📦 response/
+    │       ├── 📨 ApiResponse.java
+    │       └── 📄 PageResponse.java
+    ├── 📦 config/
+    ├── 📦 security/
+    └── 🚀 RecruitManagementApplication.java
+```
+
+
+---
+
 ## 👨‍💻 Author
 
 | |                                                                             |
