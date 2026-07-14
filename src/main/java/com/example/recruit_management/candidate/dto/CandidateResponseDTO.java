@@ -32,4 +32,7 @@ public class CandidateResponseDTO {
     @JsonInclude(JsonInclude.Include.NON_EMPTY)
     private String bio;
 
+    @JsonInclude(JsonInclude.Include.NON_EMPTY)
+    private String phoneNumber;
+
 }
