@@ -38,4 +38,10 @@ public class Candidate {
     @Column(name = "years_of_experience", nullable = false)
     private Integer yearsOfExperience;
 
+    @Column
+    private String address;
+
+    @Column
+    private String bio;
+
 }
