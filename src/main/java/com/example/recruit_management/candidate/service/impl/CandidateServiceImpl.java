@@ -10,10 +10,12 @@ import org.springframework.transaction.annotation.Transactional;
 import com.example.recruit_management.candidate.constant.CandidateMessage;
 import com.example.recruit_management.candidate.dto.CandidateCreateDTO;
 import com.example.recruit_management.candidate.dto.CandidateResponseDTO;
+import com.example.recruit_management.candidate.dto.CandidateUpdateDTO;
 import com.example.recruit_management.candidate.entity.Candidate;
 import com.example.recruit_management.candidate.exception.EmailAlreadyExistsException;
 import com.example.recruit_management.candidate.repository.CandidateRepository;
 import com.example.recruit_management.candidate.service.ICandidateService;
+import com.example.recruit_management.common.exception.ResourceNotFoundException;
 import com.example.recruit_management.common.response.PageResponse;
 
 import lombok.RequiredArgsConstructor;
@@ -93,6 +95,33 @@ public class CandidateServiceImpl implements ICandidateService {
                 .isLast(candidatePage.isLast())
                 .build();
         
+    }
+
+    @Override
+    public CandidateResponseDTO update(Long id, CandidateUpdateDTO request) {
+        
+        Candidate exist = candidateRepository.findById(id)
+                .orElseThrow(
+                    () -> new ResourceNotFoundException(
+                        CandidateMessage.NOT_FOUND
+                    )
+                );
+
+        exist.setAddress(request.getAddress());
+        exist.setBio(request.getBio());
+
+        Candidate savedCandidate = candidateRepository.save(exist);
+
+        return CandidateResponseDTO.builder()
+                .id(savedCandidate.getId())
+                .fullName(savedCandidate.getFullName())
+                .email(savedCandidate.getEmail())
+                .age(savedCandidate.getAge())
+                .yearsOfExperience(savedCandidate.getYearsOfExperience())
+                .address(savedCandidate.getAddress())
+                .bio(savedCandidate.getBio())
+                .build();
+
     }
 
 }
