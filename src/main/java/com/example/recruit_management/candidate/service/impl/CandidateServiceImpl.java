@@ -43,6 +43,7 @@ public class CandidateServiceImpl implements ICandidateService {
                 .email(request.getEmail())
                 .age(request.getAge())
                 .yearsOfExperience(request.getYearsOfExperience())
+                .phoneNumber(request.getPhoneNumber())
                 .build();
 
         Candidate savedCandidate = candidateRepository.save(candidateEntity);
@@ -53,6 +54,7 @@ public class CandidateServiceImpl implements ICandidateService {
                 .email(savedCandidate.getEmail())
                 .age(savedCandidate.getAge())
                 .yearsOfExperience(savedCandidate.getYearsOfExperience())
+                .phoneNumber(savedCandidate.getPhoneNumber())
                 .build();
 
     }
@@ -120,6 +122,7 @@ public class CandidateServiceImpl implements ICandidateService {
                 .yearsOfExperience(savedCandidate.getYearsOfExperience())
                 .address(savedCandidate.getAddress())
                 .bio(savedCandidate.getBio())
+                .phoneNumber(savedCandidate.getPhoneNumber())
                 .build();
 
     }
