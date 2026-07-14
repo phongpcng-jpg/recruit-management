@@ -47,4 +47,10 @@ public final class CandidateMessage {
         return "Email '" + email + "' đã được sử dụng bởi ứng viên khác!";
     }
 
+    public static final String ADDRESS_NOT_BLANK =
+            "Địa chỉ của ứng viên không được để trống.";
+
+    public static final String BIO_SIZE =
+            "Tiểu sử của ứng viên phải từ 10 đến 200 ký tự.";
+
 }
