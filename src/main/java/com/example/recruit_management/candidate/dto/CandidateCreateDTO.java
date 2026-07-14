@@ -6,6 +6,7 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -36,5 +37,9 @@ public class CandidateCreateDTO {
     @NotNull(message = CandidateMessage.YEAR_OF_EXPERIENCE_NOT_NULL)
     @Min(value = 0, message = CandidateMessage.YEAR_OF_EXPERIENCE_MIN)
     private Integer yearsOfExperience;
+
+    @Pattern(regexp = "^0[35789]\\d{8}$", message = CandidateMessage.PHONE_PATTERN)
+    @Builder.Default
+    private String phoneNumber = null;
 
 }
