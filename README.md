@@ -43,6 +43,8 @@ com/example/recruit_management/
     │       ├── 📋 CandidateCreateDTO.java
     │       └── 📋 CandidateResponseDTO.java
     ├── 📦 common/
+    │   ├── 📦 constant/
+    │   │   └── 🔒 CommonMessage.java
     │   ├── 📦 exception/
     │   │   ├── 🛡️ GlobalExceptionHandler.java
     │   │   ├── 🚨 BusinessException.java
